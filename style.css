@@ -1,0 +1,33 @@
+*{box-sizing: border-box}
+p {
+    background: #34cf00;
+}
+b{
+    background: #df8d22;
+    padding: 1rem 1rem 1rem;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.5rem;
+}
+div {
+    width: 100px; 
+    height: 100px; 
+    margin: 10 px;
+}
+
+span {
+    display: block;
+    width: 100px;
+    height: 100px;
+    color: purple;
+    font-size: 30px;
+    padding: 10px;
+}
+
+.block1 {
+    background-color: rgb(238, 52, 52);
+}
+
+.block2 {
+    background-color: rgb(111, 223, 30);
+}
